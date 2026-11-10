@@ -1,0 +1,9 @@
+# Simpan sebagai .streamlit/config.toml di direktori proyek.
+# Mengikuti tema gelap untuk widget native, tabel, popover, dan sistem.
+[theme]
+base = "dark"
+primaryColor = "#699fc2"
+backgroundColor = "#0e151e"
+secondaryBackgroundColor = "#18232e"
+textColor = "#e6edf5"
+font = "sans serif"
